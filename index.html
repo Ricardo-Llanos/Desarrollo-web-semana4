@@ -40,6 +40,9 @@
                         <a class="nav-link text-white" href="#contact">Contact</a>
                     </li>
                     <li class="nav-item">
+                        <button id="themeToggle" class="btn btn-outline-light rounded-full px-4 py-2">Light Mode</button>
+                    </li>
+                    <li class="nav-item">
                         <a href="#contact" class="btn bg-cyan-500 hover:bg-cyan-400 text-white rounded-full px-4 py-2">Download CV</a>
                     </li>
                 </ul>
@@ -48,11 +51,11 @@
     </nav>
 
     <!-- Hero Section -->
-    <section id="hero" class="relative overflow-hidden bg-[#081730] text-white py-5">
+    <section id="hero" class="relative overflow-hidden bg-[#081730] text-white py-5 bg-dark-mode hero-section">
         <div class="container py-5">
             <div class="row justify-content-center align-items-center">
                 <div class="col-lg-10">
-                    <div class="bg-[#0f1e4a]/90 border border-white/10 rounded-[2rem] p-4 p-lg-5 shadow-[0_35px_120px_rgba(15,23,42,0.45)] backdrop-blur-lg">
+                    <div class="hero-card bg-[#0f1e4a]/90 border border-white/10 rounded-[2rem] p-4 p-lg-5 shadow-[0_35px_120px_rgba(15,23,42,0.45)] backdrop-blur-lg">
                         <div class="row align-items-center gy-4">
                             <div class="col-lg-6 text-center text-lg-start">
                                 <span class="d-inline-block mb-3 text-xs uppercase tracking-[0.4em] text-cyan-300">Portfolio</span>
@@ -91,28 +94,13 @@
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="bg-[#081730] py-5">
-        <div class="container">
-            <h2 class="text-center mb-4 text-white">Sobre Mí</h2>
-            <div class="row align-items-center">
-                <div class="col-md-6">
-                    <p class="text-slate-300">Soy un desarrollador web con experiencia en HTML, CSS y JavaScript. Me encanta crear sitios web responsivos y funcionales.</p>
-                </div>
-                <div class="col-md-6 text-center">
-                    <img src="images/Foto_de_perfil.png" alt="Foto de perfil" class="img-fluid rounded-circle border border-white/10 shadow-lg" style="max-width: 280px;">
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Skills Section -->
     <section id="skills" class="bg-[#081730] py-5">
         <div class="container">
             <h2 class="text-center mb-4">Habilidades</h2>
             <div class="row">
                 <div class="col-md-4 mb-3">
-                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                    <div class="card dark-card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
                         <div class="card-body text-center">
                             <h5 class="card-title text-white">HTML</h5>
                             <p class="card-text text-slate-300">Estructura web semántica</p>
@@ -120,7 +108,7 @@
                     </div>
                 </div>
                 <div class="col-md-4 mb-3">
-                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                    <div class="card dark-card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
                         <div class="card-body text-center">
                             <h5 class="card-title text-white">CSS</h5>
                             <p class="card-text text-slate-300">Estilos y diseño responsivo</p>
@@ -128,7 +116,7 @@
                     </div>
                 </div>
                 <div class="col-md-4 mb-3">
-                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                    <div class="card dark-card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
                         <div class="card-body text-center">
                             <h5 class="card-title text-white">JavaScript</h5>
                             <p class="card-text text-slate-300">Interactividad y funcionalidad</p>
@@ -145,7 +133,7 @@
             <h2 class="text-center mb-4 text-white">Proyectos</h2>
             <div class="row">
                 <div class="col-md-4 mb-3">
-                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                    <div class="card dark-card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
                         <div class="card-body">
                             <h5 class="card-title text-white">Proyecto 1</h5>
                             <p class="card-text text-slate-300">Descripción breve del proyecto.</p>
@@ -154,7 +142,7 @@
                     </div>
                 </div>
                 <div class="col-md-4 mb-3">
-                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                    <div class="card dark-card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
                         <div class="card-body">
                             <h5 class="card-title text-white">Proyecto 2</h5>
                             <p class="card-text text-slate-300">Descripción breve del proyecto.</p>
@@ -163,7 +151,7 @@
                     </div>
                 </div>
                 <div class="col-md-4 mb-3">
-                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                    <div class="card dark-card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
                         <div class="card-body">
                             <h5 class="card-title text-white">Proyecto 3</h5>
                             <p class="card-text text-slate-300">Descripción breve del proyecto.</p>
