@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Personal</title>
+    <meta name="description" content="Portafolio personal de un desarrollador web especializado en HTML, CSS y JavaScript.">
+    <meta name="keywords" content="desarrollador web, portafolio, HTML, CSS, JavaScript, Bootstrap, Tailwind">
+    <meta name="author" content="Tu Nombre">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Estilos locales -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-[#081730] shadow-[0_25px_80px_rgba(15,23,42,0.35)] py-3">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white fw-bold" href="#">Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto d-flex align-items-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#projects">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="btn bg-cyan-500 hover:bg-cyan-400 text-white rounded-full px-4 py-2">Download CV</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative overflow-hidden bg-[#081730] text-white py-5">
+        <div class="container py-5">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-lg-10">
+                    <div class="bg-[#0f1e4a]/90 border border-white/10 rounded-[2rem] p-4 p-lg-5 shadow-[0_35px_120px_rgba(15,23,42,0.45)] backdrop-blur-lg">
+                        <div class="row align-items-center gy-4">
+                            <div class="col-lg-6 text-center text-lg-start">
+                                <span class="d-inline-block mb-3 text-xs uppercase tracking-[0.4em] text-cyan-300">Portfolio</span>
+                                <h1 class="display-4 text-balance mb-3">Hello, I&apos;m <strong class="text-cyan-300">Ricardo Alexander</strong></h1>
+                                <p class="lead text-slate-300 mb-4">Frontend developer creating modern web experiences with elegant design and strong performance.</p>
+                                <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                                    <a href="#contact" class="btn btn-primary btn-lg rounded-pill px-4">Hire Me</a>
+                                    <a href="#projects" class="btn btn-outline-light btn-lg rounded-pill px-4">Contact Me</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <div class="relative inline-flex items-center justify-center mx-auto rounded-full bg-gradient-to-r from-cyan-400 via-sky-500 to-indigo-600 p-1 shadow-[0_25px_60px_rgba(56,189,248,0.35)]" style="width: 320px; height: 320px;">
+                                    <div class="rounded-full bg-[#081730] p-3 w-full h-full flex items-center justify-center">
+                                        <img src="images/Foto_de_perfil.png" alt="Foto de perfil" class="rounded-full img-fluid" style="max-width: 280px; height: auto;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row text-center text-white mt-5 pt-3 border-top border-white/10">
+                            <div class="col-6 col-md-3 mb-3 mb-md-0">
+                                <p class="mb-1 text-cyan-300 fw-bold">1+</p>
+                                <p class="mb-0 text-slate-300">Years experience</p>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-md-0">
+                                <p class="mb-1 text-cyan-300 fw-bold">4+</p>
+                                <p class="mb-0 text-slate-300">Projects completed</p>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-md-0">
+                                <p class="mb-1 text-cyan-300 fw-bold">5+</p>
+                                <p class="mb-0 text-slate-300">Technologies mastered</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-[#081730] py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 text-white">Sobre Mí</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-slate-300">Soy un desarrollador web con experiencia en HTML, CSS y JavaScript. Me encanta crear sitios web responsivos y funcionales.</p>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="images/Foto_de_perfil.png" alt="Foto de perfil" class="img-fluid rounded-circle border border-white/10 shadow-lg" style="max-width: 280px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="bg-[#081730] py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Habilidades</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-white">HTML</h5>
+                            <p class="card-text text-slate-300">Estructura web semántica</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-white">CSS</h5>
+                            <p class="card-text text-slate-300">Estilos y diseño responsivo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-white">JavaScript</h5>
+                            <p class="card-text text-slate-300">Interactividad y funcionalidad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="bg-[#081730] py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 text-white">Proyectos</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                        <div class="card-body">
+                            <h5 class="card-title text-white">Proyecto 1</h5>
+                            <p class="card-text text-slate-300">Descripción breve del proyecto.</p>
+                            <a href="#" class="btn btn-primary">Ver Proyecto</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                        <div class="card-body">
+                            <h5 class="card-title text-white">Proyecto 2</h5>
+                            <p class="card-text text-slate-300">Descripción breve del proyecto.</p>
+                            <a href="#" class="btn btn-primary">Ver Proyecto</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card rounded-xl shadow-lg hover:scale-105 transition-transform border border-white/10 bg-[#0f1e4a]">
+                        <div class="card-body">
+                            <h5 class="card-title text-white">Proyecto 3</h5>
+                            <p class="card-text text-slate-300">Descripción breve del proyecto.</p>
+                            <a href="#" class="btn btn-primary">Ver Proyecto</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-[#081730] py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 text-white">Contacto</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form class="needs-validation" novalidate>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="name" required>
+                            <div class="invalid-feedback">
+                                Por favor, ingresa tu nombre.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                            <div class="invalid-feedback">
+                                Por favor, ingresa un email válido.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="message" rows="3" required></textarea>
+                            <div class="invalid-feedback">
+                                Por favor, ingresa un mensaje.
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2023 Mi Nombre. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
